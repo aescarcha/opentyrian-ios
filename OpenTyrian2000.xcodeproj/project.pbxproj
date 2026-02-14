@@ -1,0 +1,751 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C0000001AAAAAAAA00000001 /* animlib.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000001AAAAAAAA00000001 /* animlib.c */; };
+		C0000002AAAAAAAA00000002 /* arg_parse.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000002AAAAAAAA00000002 /* arg_parse.c */; };
+		C0000003AAAAAAAA00000003 /* backgrnd.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000003AAAAAAAA00000003 /* backgrnd.c */; };
+		C0000004AAAAAAAA00000004 /* config.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000004AAAAAAAA00000004 /* config.c */; };
+		C0000005AAAAAAAA00000005 /* config_file.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000005AAAAAAAA00000005 /* config_file.c */; };
+		C0000006AAAAAAAA00000006 /* destruct.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000006AAAAAAAA00000006 /* destruct.c */; };
+		C0000007AAAAAAAA00000007 /* editship.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000007AAAAAAAA00000007 /* editship.c */; };
+		C0000008AAAAAAAA00000008 /* episodes.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000008AAAAAAAA00000008 /* episodes.c */; };
+		C0000009AAAAAAAA00000009 /* file.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000009AAAAAAAA00000009 /* file.c */; };
+		C0000010AAAAAAAA00000010 /* font.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000010AAAAAAAA00000010 /* font.c */; };
+		C0000011AAAAAAAA00000011 /* fonthand.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000011AAAAAAAA00000011 /* fonthand.c */; };
+		C0000012AAAAAAAA00000012 /* game_menu.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000012AAAAAAAA00000012 /* game_menu.c */; };
+		C0000013AAAAAAAA00000013 /* helptext.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000013AAAAAAAA00000013 /* helptext.c */; };
+		C0000014AAAAAAAA00000014 /* joystick.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000014AAAAAAAA00000014 /* joystick.c */; };
+		C0000015AAAAAAAA00000015 /* jukebox.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000015AAAAAAAA00000015 /* jukebox.c */; };
+		C0000016AAAAAAAA00000016 /* keyboard.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000016AAAAAAAA00000016 /* keyboard.c */; };
+		C0000017AAAAAAAA00000017 /* lds_play.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000017AAAAAAAA00000017 /* lds_play.c */; };
+		C0000018AAAAAAAA00000018 /* loudness.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000018AAAAAAAA00000018 /* loudness.c */; };
+		C0000019AAAAAAAA00000019 /* lvllib.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000019AAAAAAAA00000019 /* lvllib.c */; };
+		C0000020AAAAAAAA00000020 /* lvlmast.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000020AAAAAAAA00000020 /* lvlmast.c */; };
+		C0000021AAAAAAAA00000021 /* mainint.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000021AAAAAAAA00000021 /* mainint.c */; };
+		C0000022AAAAAAAA00000022 /* menus.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000022AAAAAAAA00000022 /* menus.c */; };
+		C0000023AAAAAAAA00000023 /* mouse.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000023AAAAAAAA00000023 /* mouse.c */; };
+		C0000024AAAAAAAA00000024 /* mtrand.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000024AAAAAAAA00000024 /* mtrand.c */; };
+		C0000025AAAAAAAA00000025 /* musmast.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000025AAAAAAAA00000025 /* musmast.c */; };
+		C0000026AAAAAAAA00000026 /* network.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000026AAAAAAAA00000026 /* network.c */; };
+		C0000027AAAAAAAA00000027 /* nortsong.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000027AAAAAAAA00000027 /* nortsong.c */; };
+		C0000028AAAAAAAA00000028 /* nortvars.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000028AAAAAAAA00000028 /* nortvars.c */; };
+		C0000029AAAAAAAA00000029 /* opentyr.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000029AAAAAAAA00000029 /* opentyr.c */; };
+		C0000030AAAAAAAA00000030 /* opl.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000030AAAAAAAA00000030 /* opl.c */; };
+		C0000031AAAAAAAA00000031 /* palette.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000031AAAAAAAA00000031 /* palette.c */; };
+		C0000032AAAAAAAA00000032 /* params.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000032AAAAAAAA00000032 /* params.c */; };
+		C0000033AAAAAAAA00000033 /* pcxload.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000033AAAAAAAA00000033 /* pcxload.c */; };
+		C0000034AAAAAAAA00000034 /* pcxmast.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000034AAAAAAAA00000034 /* pcxmast.c */; };
+		C0000035AAAAAAAA00000035 /* picload.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000035AAAAAAAA00000035 /* picload.c */; };
+		C0000036AAAAAAAA00000036 /* player.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000036AAAAAAAA00000036 /* player.c */; };
+		C0000037AAAAAAAA00000037 /* shots.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000037AAAAAAAA00000037 /* shots.c */; };
+		C0000038AAAAAAAA00000038 /* sizebuf.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000038AAAAAAAA00000038 /* sizebuf.c */; };
+		C0000039AAAAAAAA00000039 /* sndmast.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000039AAAAAAAA00000039 /* sndmast.c */; };
+		C0000040AAAAAAAA00000040 /* sprite.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000040AAAAAAAA00000040 /* sprite.c */; };
+		C0000041AAAAAAAA00000041 /* starlib.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000041AAAAAAAA00000041 /* starlib.c */; };
+		C0000042AAAAAAAA00000042 /* tyrian2.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000042AAAAAAAA00000042 /* tyrian2.c */; };
+		C0000043AAAAAAAA00000043 /* varz.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000043AAAAAAAA00000043 /* varz.c */; };
+		C0000044AAAAAAAA00000044 /* vga256d.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000044AAAAAAAA00000044 /* vga256d.c */; };
+		C0000045AAAAAAAA00000045 /* vga_palette.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000045AAAAAAAA00000045 /* vga_palette.c */; };
+		C0000046AAAAAAAA00000046 /* video.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000046AAAAAAAA00000046 /* video.c */; };
+		C0000047AAAAAAAA00000047 /* video_scale.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000047AAAAAAAA00000047 /* video_scale.c */; };
+		C0000048AAAAAAAA00000048 /* video_scale_hqNx.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000048AAAAAAAA00000048 /* video_scale_hqNx.c */; };
+		C0000049AAAAAAAA00000049 /* xmas.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000049AAAAAAAA00000049 /* xmas.c */; };
+		C0000050AAAAAAAA00000050 /* ios_main.m in Sources */ = {isa = PBXBuildFile; fileRef = S0000050AAAAAAAA00000050 /* ios_main.m */; };
+		C0000051AAAAAAAA00000051 /* ios_controls.m in Sources */ = {isa = PBXBuildFile; fileRef = S0000051AAAAAAAA00000051 /* ios_controls.m */; };
+		F0000001BBBBBBBB00000001 /* SDL2.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = FR000001BBBBBBBB00000001 /* SDL2.xcframework */; };
+		F0000002BBBBBBBB00000002 /* SDL2.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = FR000001BBBBBBBB00000001 /* SDL2.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		F0000003BBBBBBBB00000003 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FR000002BBBBBBBB00000002 /* AVFoundation.framework */; };
+		F0000004BBBBBBBB00000004 /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FR000003BBBBBBBB00000003 /* AudioToolbox.framework */; };
+		F0000005BBBBBBBB00000005 /* CoreAudio.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FR000004BBBBBBBB00000004 /* CoreAudio.framework */; };
+		F0000006BBBBBBBB00000006 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FR000005BBBBBBBB00000005 /* CoreGraphics.framework */; };
+		F0000007BBBBBBBB00000007 /* CoreMotion.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FR000006BBBBBBBB00000006 /* CoreMotion.framework */; };
+		F0000008BBBBBBBB00000008 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FR000007BBBBBBBB00000007 /* Foundation.framework */; };
+		F0000009BBBBBBBB00000009 /* GameController.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FR000008BBBBBBBB00000008 /* GameController.framework */; };
+		F0000010BBBBBBBB00000010 /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FR000009BBBBBBBB00000009 /* Metal.framework */; };
+		F0000011BBBBBBBB00000011 /* OpenGLES.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FR000010BBBBBBBB00000010 /* OpenGLES.framework */; };
+		F0000012BBBBBBBB00000012 /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FR000011BBBBBBBB00000011 /* QuartzCore.framework */; };
+		F0000013BBBBBBBB00000013 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FR000012BBBBBBBB00000012 /* UIKit.framework */; };
+		R0000001CCCCCCCC00000001 /* tyrian2000 in Resources */ = {isa = PBXBuildFile; fileRef = D0000001CCCCCCCC00000001 /* tyrian2000 */; };
+		R0000002CCCCCCCC00000002 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D0000002CCCCCCCC00000002 /* Assets.xcassets */; };
+		R0000003CCCCCCCC00000003 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D0000004CCCCCCCC00000004 /* LaunchScreen.storyboard */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		EMBED001DDDDDDDD00000001 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				F0000002BBBBBBBB00000002 /* SDL2.xcframework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		D0000001CCCCCCCC00000001 /* tyrian2000 */ = {isa = PBXFileReference; lastKnownFileType = folder; name = tyrian2000; path = ../tyrian2000; sourceTree = "<group>"; };
+		D0000002CCCCCCCC00000002 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D0000003CCCCCCCC00000003 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D0000004CCCCCCCC00000004 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		FR000001BBBBBBBB00000001 /* SDL2.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = SDL2.xcframework; path = Frameworks/SDL2.xcframework; sourceTree = "<group>"; };
+		FR000002BBBBBBBB00000002 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		FR000003BBBBBBBB00000003 /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT; };
+		FR000004BBBBBBBB00000004 /* CoreAudio.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreAudio.framework; path = System/Library/Frameworks/CoreAudio.framework; sourceTree = SDKROOT; };
+		FR000005BBBBBBBB00000005 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		FR000006BBBBBBBB00000006 /* CoreMotion.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMotion.framework; path = System/Library/Frameworks/CoreMotion.framework; sourceTree = SDKROOT; };
+		FR000007BBBBBBBB00000007 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		FR000008BBBBBBBB00000008 /* GameController.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = GameController.framework; path = System/Library/Frameworks/GameController.framework; sourceTree = SDKROOT; };
+		FR000009BBBBBBBB00000009 /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+		FR000010BBBBBBBB00000010 /* OpenGLES.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenGLES.framework; path = System/Library/Frameworks/OpenGLES.framework; sourceTree = SDKROOT; };
+		FR000011BBBBBBBB00000011 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+		FR000012BBBBBBBB00000012 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		H0000001AAAAAAAA00000001 /* animlib.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = animlib.h; sourceTree = "<group>"; };
+		H0000002AAAAAAAA00000002 /* arg_parse.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = arg_parse.h; sourceTree = "<group>"; };
+		H0000003AAAAAAAA00000003 /* backgrnd.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = backgrnd.h; sourceTree = "<group>"; };
+		H0000004AAAAAAAA00000004 /* config.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = config.h; sourceTree = "<group>"; };
+		H0000005AAAAAAAA00000005 /* config_file.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = config_file.h; sourceTree = "<group>"; };
+		H0000006AAAAAAAA00000006 /* destruct.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = destruct.h; sourceTree = "<group>"; };
+		H0000007AAAAAAAA00000007 /* editship.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = editship.h; sourceTree = "<group>"; };
+		H0000008AAAAAAAA00000008 /* episodes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = episodes.h; sourceTree = "<group>"; };
+		H0000009AAAAAAAA00000009 /* file.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = file.h; sourceTree = "<group>"; };
+		H0000010AAAAAAAA00000010 /* font.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = font.h; sourceTree = "<group>"; };
+		H0000011AAAAAAAA00000011 /* fonthand.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = fonthand.h; sourceTree = "<group>"; };
+		H0000012AAAAAAAA00000012 /* game_menu.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = game_menu.h; sourceTree = "<group>"; };
+		H0000013AAAAAAAA00000013 /* helptext.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = helptext.h; sourceTree = "<group>"; };
+		H0000014AAAAAAAA00000014 /* joystick.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = joystick.h; sourceTree = "<group>"; };
+		H0000015AAAAAAAA00000015 /* jukebox.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = jukebox.h; sourceTree = "<group>"; };
+		H0000016AAAAAAAA00000016 /* keyboard.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = keyboard.h; sourceTree = "<group>"; };
+		H0000017AAAAAAAA00000017 /* lds_play.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = lds_play.h; sourceTree = "<group>"; };
+		H0000018AAAAAAAA00000018 /* loudness.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = loudness.h; sourceTree = "<group>"; };
+		H0000019AAAAAAAA00000019 /* lvllib.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = lvllib.h; sourceTree = "<group>"; };
+		H0000020AAAAAAAA00000020 /* lvlmast.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = lvlmast.h; sourceTree = "<group>"; };
+		H0000021AAAAAAAA00000021 /* mainint.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = mainint.h; sourceTree = "<group>"; };
+		H0000022AAAAAAAA00000022 /* menus.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = menus.h; sourceTree = "<group>"; };
+		H0000023AAAAAAAA00000023 /* mouse.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = mouse.h; sourceTree = "<group>"; };
+		H0000024AAAAAAAA00000024 /* mtrand.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = mtrand.h; sourceTree = "<group>"; };
+		H0000025AAAAAAAA00000025 /* musmast.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = musmast.h; sourceTree = "<group>"; };
+		H0000026AAAAAAAA00000026 /* network.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = network.h; sourceTree = "<group>"; };
+		H0000027AAAAAAAA00000027 /* nortsong.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = nortsong.h; sourceTree = "<group>"; };
+		H0000028AAAAAAAA00000028 /* nortvars.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = nortvars.h; sourceTree = "<group>"; };
+		H0000029AAAAAAAA00000029 /* opentyr.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = opentyr.h; sourceTree = "<group>"; };
+		H0000030AAAAAAAA00000030 /* opentyrian_version.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = opentyrian_version.h; sourceTree = "<group>"; };
+		H0000031AAAAAAAA00000031 /* opl.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = opl.h; sourceTree = "<group>"; };
+		H0000032AAAAAAAA00000032 /* palette.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = palette.h; sourceTree = "<group>"; };
+		H0000033AAAAAAAA00000033 /* params.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = params.h; sourceTree = "<group>"; };
+		H0000034AAAAAAAA00000034 /* pcxload.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = pcxload.h; sourceTree = "<group>"; };
+		H0000035AAAAAAAA00000035 /* pcxmast.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = pcxmast.h; sourceTree = "<group>"; };
+		H0000036AAAAAAAA00000036 /* picload.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = picload.h; sourceTree = "<group>"; };
+		H0000037AAAAAAAA00000037 /* player.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = player.h; sourceTree = "<group>"; };
+		H0000038AAAAAAAA00000038 /* shots.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = shots.h; sourceTree = "<group>"; };
+		H0000039AAAAAAAA00000039 /* sizebuf.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = sizebuf.h; sourceTree = "<group>"; };
+		H0000040AAAAAAAA00000040 /* sndmast.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = sndmast.h; sourceTree = "<group>"; };
+		H0000041AAAAAAAA00000041 /* sprite.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = sprite.h; sourceTree = "<group>"; };
+		H0000042AAAAAAAA00000042 /* starlib.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = starlib.h; sourceTree = "<group>"; };
+		H0000043AAAAAAAA00000043 /* tyrian2.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = tyrian2.h; sourceTree = "<group>"; };
+		H0000044AAAAAAAA00000044 /* varz.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = varz.h; sourceTree = "<group>"; };
+		H0000045AAAAAAAA00000045 /* vga256d.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = vga256d.h; sourceTree = "<group>"; };
+		H0000046AAAAAAAA00000046 /* vga_palette.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = vga_palette.h; sourceTree = "<group>"; };
+		H0000047AAAAAAAA00000047 /* video.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = video.h; sourceTree = "<group>"; };
+		H0000048AAAAAAAA00000048 /* video_scale.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = video_scale.h; sourceTree = "<group>"; };
+		H0000049AAAAAAAA00000049 /* xmas.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = xmas.h; sourceTree = "<group>"; };
+		H0000050AAAAAAAA00000050 /* ios_controls.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ios_controls.h; sourceTree = "<group>"; };
+		PROD0001EEEEEEEE00000001 /* OpenTyrian2000.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OpenTyrian2000.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		S0000001AAAAAAAA00000001 /* animlib.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = animlib.c; sourceTree = "<group>"; };
+		S0000002AAAAAAAA00000002 /* arg_parse.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = arg_parse.c; sourceTree = "<group>"; };
+		S0000003AAAAAAAA00000003 /* backgrnd.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = backgrnd.c; sourceTree = "<group>"; };
+		S0000004AAAAAAAA00000004 /* config.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = config.c; sourceTree = "<group>"; };
+		S0000005AAAAAAAA00000005 /* config_file.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = config_file.c; sourceTree = "<group>"; };
+		S0000006AAAAAAAA00000006 /* destruct.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = destruct.c; sourceTree = "<group>"; };
+		S0000007AAAAAAAA00000007 /* editship.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = editship.c; sourceTree = "<group>"; };
+		S0000008AAAAAAAA00000008 /* episodes.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = episodes.c; sourceTree = "<group>"; };
+		S0000009AAAAAAAA00000009 /* file.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = file.c; sourceTree = "<group>"; };
+		S0000010AAAAAAAA00000010 /* font.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = font.c; sourceTree = "<group>"; };
+		S0000011AAAAAAAA00000011 /* fonthand.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = fonthand.c; sourceTree = "<group>"; };
+		S0000012AAAAAAAA00000012 /* game_menu.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = game_menu.c; sourceTree = "<group>"; };
+		S0000013AAAAAAAA00000013 /* helptext.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = helptext.c; sourceTree = "<group>"; };
+		S0000014AAAAAAAA00000014 /* joystick.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = joystick.c; sourceTree = "<group>"; };
+		S0000015AAAAAAAA00000015 /* jukebox.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = jukebox.c; sourceTree = "<group>"; };
+		S0000016AAAAAAAA00000016 /* keyboard.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = keyboard.c; sourceTree = "<group>"; };
+		S0000017AAAAAAAA00000017 /* lds_play.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = lds_play.c; sourceTree = "<group>"; };
+		S0000018AAAAAAAA00000018 /* loudness.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = loudness.c; sourceTree = "<group>"; };
+		S0000019AAAAAAAA00000019 /* lvllib.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = lvllib.c; sourceTree = "<group>"; };
+		S0000020AAAAAAAA00000020 /* lvlmast.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = lvlmast.c; sourceTree = "<group>"; };
+		S0000021AAAAAAAA00000021 /* mainint.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = mainint.c; sourceTree = "<group>"; };
+		S0000022AAAAAAAA00000022 /* menus.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = menus.c; sourceTree = "<group>"; };
+		S0000023AAAAAAAA00000023 /* mouse.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = mouse.c; sourceTree = "<group>"; };
+		S0000024AAAAAAAA00000024 /* mtrand.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = mtrand.c; sourceTree = "<group>"; };
+		S0000025AAAAAAAA00000025 /* musmast.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = musmast.c; sourceTree = "<group>"; };
+		S0000026AAAAAAAA00000026 /* network.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = network.c; sourceTree = "<group>"; };
+		S0000027AAAAAAAA00000027 /* nortsong.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = nortsong.c; sourceTree = "<group>"; };
+		S0000028AAAAAAAA00000028 /* nortvars.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = nortvars.c; sourceTree = "<group>"; };
+		S0000029AAAAAAAA00000029 /* opentyr.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = opentyr.c; sourceTree = "<group>"; };
+		S0000030AAAAAAAA00000030 /* opl.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = opl.c; sourceTree = "<group>"; };
+		S0000031AAAAAAAA00000031 /* palette.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = palette.c; sourceTree = "<group>"; };
+		S0000032AAAAAAAA00000032 /* params.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = params.c; sourceTree = "<group>"; };
+		S0000033AAAAAAAA00000033 /* pcxload.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = pcxload.c; sourceTree = "<group>"; };
+		S0000034AAAAAAAA00000034 /* pcxmast.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = pcxmast.c; sourceTree = "<group>"; };
+		S0000035AAAAAAAA00000035 /* picload.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = picload.c; sourceTree = "<group>"; };
+		S0000036AAAAAAAA00000036 /* player.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = player.c; sourceTree = "<group>"; };
+		S0000037AAAAAAAA00000037 /* shots.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = shots.c; sourceTree = "<group>"; };
+		S0000038AAAAAAAA00000038 /* sizebuf.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = sizebuf.c; sourceTree = "<group>"; };
+		S0000039AAAAAAAA00000039 /* sndmast.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = sndmast.c; sourceTree = "<group>"; };
+		S0000040AAAAAAAA00000040 /* sprite.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = sprite.c; sourceTree = "<group>"; };
+		S0000041AAAAAAAA00000041 /* starlib.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = starlib.c; sourceTree = "<group>"; };
+		S0000042AAAAAAAA00000042 /* tyrian2.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = tyrian2.c; sourceTree = "<group>"; };
+		S0000043AAAAAAAA00000043 /* varz.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = varz.c; sourceTree = "<group>"; };
+		S0000044AAAAAAAA00000044 /* vga256d.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = vga256d.c; sourceTree = "<group>"; };
+		S0000045AAAAAAAA00000045 /* vga_palette.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = vga_palette.c; sourceTree = "<group>"; };
+		S0000046AAAAAAAA00000046 /* video.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = video.c; sourceTree = "<group>"; };
+		S0000047AAAAAAAA00000047 /* video_scale.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = video_scale.c; sourceTree = "<group>"; };
+		S0000048AAAAAAAA00000048 /* video_scale_hqNx.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = video_scale_hqNx.c; sourceTree = "<group>"; };
+		S0000049AAAAAAAA00000049 /* xmas.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = xmas.c; sourceTree = "<group>"; };
+		S0000050AAAAAAAA00000050 /* ios_main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ios_main.m; sourceTree = "<group>"; };
+		S0000051AAAAAAAA00000051 /* ios_controls.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ios_controls.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FRAM0001FFFFFFFF00000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F0000001BBBBBBBB00000001 /* SDL2.xcframework in Frameworks */,
+				F0000003BBBBBBBB00000003 /* AVFoundation.framework in Frameworks */,
+				F0000004BBBBBBBB00000004 /* AudioToolbox.framework in Frameworks */,
+				F0000005BBBBBBBB00000005 /* CoreAudio.framework in Frameworks */,
+				F0000006BBBBBBBB00000006 /* CoreGraphics.framework in Frameworks */,
+				F0000007BBBBBBBB00000007 /* CoreMotion.framework in Frameworks */,
+				F0000008BBBBBBBB00000008 /* Foundation.framework in Frameworks */,
+				F0000009BBBBBBBB00000009 /* GameController.framework in Frameworks */,
+				F0000010BBBBBBBB00000010 /* Metal.framework in Frameworks */,
+				F0000011BBBBBBBB00000011 /* OpenGLES.framework in Frameworks */,
+				F0000012BBBBBBBB00000012 /* QuartzCore.framework in Frameworks */,
+				F0000013BBBBBBBB00000013 /* UIKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		GRP00001GGGGGGGG00000001 /* OpenTyrian2000 */ = {
+			isa = PBXGroup;
+			children = (
+				S0000050AAAAAAAA00000050 /* ios_main.m */,
+				H0000050AAAAAAAA00000050 /* ios_controls.h */,
+				S0000051AAAAAAAA00000051 /* ios_controls.m */,
+				D0000002CCCCCCCC00000002 /* Assets.xcassets */,
+				D0000003CCCCCCCC00000003 /* Info.plist */,
+				D0000004CCCCCCCC00000004 /* LaunchScreen.storyboard */,
+			);
+			path = OpenTyrian2000;
+			sourceTree = "<group>";
+		};
+		GRP00002GGGGGGGG00000002 /* src */ = {
+			isa = PBXGroup;
+			children = (
+				S0000001AAAAAAAA00000001 /* animlib.c */,
+				H0000001AAAAAAAA00000001 /* animlib.h */,
+				S0000002AAAAAAAA00000002 /* arg_parse.c */,
+				H0000002AAAAAAAA00000002 /* arg_parse.h */,
+				S0000003AAAAAAAA00000003 /* backgrnd.c */,
+				H0000003AAAAAAAA00000003 /* backgrnd.h */,
+				S0000004AAAAAAAA00000004 /* config.c */,
+				H0000004AAAAAAAA00000004 /* config.h */,
+				S0000005AAAAAAAA00000005 /* config_file.c */,
+				H0000005AAAAAAAA00000005 /* config_file.h */,
+				S0000006AAAAAAAA00000006 /* destruct.c */,
+				H0000006AAAAAAAA00000006 /* destruct.h */,
+				S0000007AAAAAAAA00000007 /* editship.c */,
+				H0000007AAAAAAAA00000007 /* editship.h */,
+				S0000008AAAAAAAA00000008 /* episodes.c */,
+				H0000008AAAAAAAA00000008 /* episodes.h */,
+				S0000009AAAAAAAA00000009 /* file.c */,
+				H0000009AAAAAAAA00000009 /* file.h */,
+				S0000010AAAAAAAA00000010 /* font.c */,
+				H0000010AAAAAAAA00000010 /* font.h */,
+				S0000011AAAAAAAA00000011 /* fonthand.c */,
+				H0000011AAAAAAAA00000011 /* fonthand.h */,
+				S0000012AAAAAAAA00000012 /* game_menu.c */,
+				H0000012AAAAAAAA00000012 /* game_menu.h */,
+				S0000013AAAAAAAA00000013 /* helptext.c */,
+				H0000013AAAAAAAA00000013 /* helptext.h */,
+				S0000014AAAAAAAA00000014 /* joystick.c */,
+				H0000014AAAAAAAA00000014 /* joystick.h */,
+				S0000015AAAAAAAA00000015 /* jukebox.c */,
+				H0000015AAAAAAAA00000015 /* jukebox.h */,
+				S0000016AAAAAAAA00000016 /* keyboard.c */,
+				H0000016AAAAAAAA00000016 /* keyboard.h */,
+				S0000017AAAAAAAA00000017 /* lds_play.c */,
+				H0000017AAAAAAAA00000017 /* lds_play.h */,
+				S0000018AAAAAAAA00000018 /* loudness.c */,
+				H0000018AAAAAAAA00000018 /* loudness.h */,
+				S0000019AAAAAAAA00000019 /* lvllib.c */,
+				H0000019AAAAAAAA00000019 /* lvllib.h */,
+				S0000020AAAAAAAA00000020 /* lvlmast.c */,
+				H0000020AAAAAAAA00000020 /* lvlmast.h */,
+				S0000021AAAAAAAA00000021 /* mainint.c */,
+				H0000021AAAAAAAA00000021 /* mainint.h */,
+				S0000022AAAAAAAA00000022 /* menus.c */,
+				H0000022AAAAAAAA00000022 /* menus.h */,
+				S0000023AAAAAAAA00000023 /* mouse.c */,
+				H0000023AAAAAAAA00000023 /* mouse.h */,
+				S0000024AAAAAAAA00000024 /* mtrand.c */,
+				H0000024AAAAAAAA00000024 /* mtrand.h */,
+				S0000025AAAAAAAA00000025 /* musmast.c */,
+				H0000025AAAAAAAA00000025 /* musmast.h */,
+				S0000026AAAAAAAA00000026 /* network.c */,
+				H0000026AAAAAAAA00000026 /* network.h */,
+				S0000027AAAAAAAA00000027 /* nortsong.c */,
+				H0000027AAAAAAAA00000027 /* nortsong.h */,
+				S0000028AAAAAAAA00000028 /* nortvars.c */,
+				H0000028AAAAAAAA00000028 /* nortvars.h */,
+				S0000029AAAAAAAA00000029 /* opentyr.c */,
+				H0000029AAAAAAAA00000029 /* opentyr.h */,
+				H0000030AAAAAAAA00000030 /* opentyrian_version.h */,
+				S0000030AAAAAAAA00000030 /* opl.c */,
+				H0000031AAAAAAAA00000031 /* opl.h */,
+				S0000031AAAAAAAA00000031 /* palette.c */,
+				H0000032AAAAAAAA00000032 /* palette.h */,
+				S0000032AAAAAAAA00000032 /* params.c */,
+				H0000033AAAAAAAA00000033 /* params.h */,
+				S0000033AAAAAAAA00000033 /* pcxload.c */,
+				H0000034AAAAAAAA00000034 /* pcxload.h */,
+				S0000034AAAAAAAA00000034 /* pcxmast.c */,
+				H0000035AAAAAAAA00000035 /* pcxmast.h */,
+				S0000035AAAAAAAA00000035 /* picload.c */,
+				H0000036AAAAAAAA00000036 /* picload.h */,
+				S0000036AAAAAAAA00000036 /* player.c */,
+				H0000037AAAAAAAA00000037 /* player.h */,
+				S0000037AAAAAAAA00000037 /* shots.c */,
+				H0000038AAAAAAAA00000038 /* shots.h */,
+				S0000038AAAAAAAA00000038 /* sizebuf.c */,
+				H0000039AAAAAAAA00000039 /* sizebuf.h */,
+				S0000039AAAAAAAA00000039 /* sndmast.c */,
+				H0000040AAAAAAAA00000040 /* sndmast.h */,
+				S0000040AAAAAAAA00000040 /* sprite.c */,
+				H0000041AAAAAAAA00000041 /* sprite.h */,
+				S0000041AAAAAAAA00000041 /* starlib.c */,
+				H0000042AAAAAAAA00000042 /* starlib.h */,
+				S0000042AAAAAAAA00000042 /* tyrian2.c */,
+				H0000043AAAAAAAA00000043 /* tyrian2.h */,
+				S0000043AAAAAAAA00000043 /* varz.c */,
+				H0000044AAAAAAAA00000044 /* varz.h */,
+				S0000044AAAAAAAA00000044 /* vga256d.c */,
+				H0000045AAAAAAAA00000045 /* vga256d.h */,
+				S0000045AAAAAAAA00000045 /* vga_palette.c */,
+				H0000046AAAAAAAA00000046 /* vga_palette.h */,
+				S0000046AAAAAAAA00000046 /* video.c */,
+				H0000047AAAAAAAA00000047 /* video.h */,
+				S0000047AAAAAAAA00000047 /* video_scale.c */,
+				H0000048AAAAAAAA00000048 /* video_scale.h */,
+				S0000048AAAAAAAA00000048 /* video_scale_hqNx.c */,
+				S0000049AAAAAAAA00000049 /* xmas.c */,
+				H0000049AAAAAAAA00000049 /* xmas.h */,
+			);
+			name = src;
+			path = ../src;
+			sourceTree = "<group>";
+		};
+		GRP00003GGGGGGGG00000003 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				FR000001BBBBBBBB00000001 /* SDL2.xcframework */,
+				FR000002BBBBBBBB00000002 /* AVFoundation.framework */,
+				FR000003BBBBBBBB00000003 /* AudioToolbox.framework */,
+				FR000004BBBBBBBB00000004 /* CoreAudio.framework */,
+				FR000005BBBBBBBB00000005 /* CoreGraphics.framework */,
+				FR000006BBBBBBBB00000006 /* CoreMotion.framework */,
+				FR000007BBBBBBBB00000007 /* Foundation.framework */,
+				FR000008BBBBBBBB00000008 /* GameController.framework */,
+				FR000009BBBBBBBB00000009 /* Metal.framework */,
+				FR000010BBBBBBBB00000010 /* OpenGLES.framework */,
+				FR000011BBBBBBBB00000011 /* QuartzCore.framework */,
+				FR000012BBBBBBBB00000012 /* UIKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		GRP00004GGGGGGGG00000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				PROD0001EEEEEEEE00000001 /* OpenTyrian2000.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		ROOT0001GGGGGGGG00000001 = {
+			isa = PBXGroup;
+			children = (
+				GRP00001GGGGGGGG00000001 /* OpenTyrian2000 */,
+				GRP00002GGGGGGGG00000002 /* src */,
+				D0000001CCCCCCCC00000001 /* tyrian2000 */,
+				GRP00003GGGGGGGG00000003 /* Frameworks */,
+				GRP00004GGGGGGGG00000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		TARG0001HHHHHHHH00000001 /* OpenTyrian2000 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CFGL0002IIIIIIII00000002 /* Build configuration list for PBXNativeTarget "OpenTyrian2000" */;
+			buildPhases = (
+				SRCS0001JJJJJJJJ00000001 /* Sources */,
+				FRAM0001FFFFFFFF00000001 /* Frameworks */,
+				RSRC0001KKKKKKKK00000001 /* Resources */,
+				EMBED001DDDDDDDD00000001 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OpenTyrian2000;
+			productName = OpenTyrian2000;
+			productReference = PROD0001EEEEEEEE00000001 /* OpenTyrian2000.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PROJ0001LLLLLLLL00000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					TARG0001HHHHHHHH00000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = CFGL0001IIIIIIII00000001 /* Build configuration list for PBXProject "OpenTyrian2000" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ROOT0001GGGGGGGG00000001;
+			productRefGroup = GRP00004GGGGGGGG00000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				TARG0001HHHHHHHH00000001 /* OpenTyrian2000 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		RSRC0001KKKKKKKK00000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				R0000001CCCCCCCC00000001 /* tyrian2000 in Resources */,
+				R0000002CCCCCCCC00000002 /* Assets.xcassets in Resources */,
+				R0000003CCCCCCCC00000003 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		SRCS0001JJJJJJJJ00000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C0000001AAAAAAAA00000001 /* animlib.c in Sources */,
+				C0000002AAAAAAAA00000002 /* arg_parse.c in Sources */,
+				C0000003AAAAAAAA00000003 /* backgrnd.c in Sources */,
+				C0000004AAAAAAAA00000004 /* config.c in Sources */,
+				C0000005AAAAAAAA00000005 /* config_file.c in Sources */,
+				C0000006AAAAAAAA00000006 /* destruct.c in Sources */,
+				C0000007AAAAAAAA00000007 /* editship.c in Sources */,
+				C0000008AAAAAAAA00000008 /* episodes.c in Sources */,
+				C0000009AAAAAAAA00000009 /* file.c in Sources */,
+				C0000010AAAAAAAA00000010 /* font.c in Sources */,
+				C0000011AAAAAAAA00000011 /* fonthand.c in Sources */,
+				C0000012AAAAAAAA00000012 /* game_menu.c in Sources */,
+				C0000013AAAAAAAA00000013 /* helptext.c in Sources */,
+				C0000014AAAAAAAA00000014 /* joystick.c in Sources */,
+				C0000015AAAAAAAA00000015 /* jukebox.c in Sources */,
+				C0000016AAAAAAAA00000016 /* keyboard.c in Sources */,
+				C0000017AAAAAAAA00000017 /* lds_play.c in Sources */,
+				C0000018AAAAAAAA00000018 /* loudness.c in Sources */,
+				C0000019AAAAAAAA00000019 /* lvllib.c in Sources */,
+				C0000020AAAAAAAA00000020 /* lvlmast.c in Sources */,
+				C0000021AAAAAAAA00000021 /* mainint.c in Sources */,
+				C0000022AAAAAAAA00000022 /* menus.c in Sources */,
+				C0000023AAAAAAAA00000023 /* mouse.c in Sources */,
+				C0000024AAAAAAAA00000024 /* mtrand.c in Sources */,
+				C0000025AAAAAAAA00000025 /* musmast.c in Sources */,
+				C0000026AAAAAAAA00000026 /* network.c in Sources */,
+				C0000027AAAAAAAA00000027 /* nortsong.c in Sources */,
+				C0000028AAAAAAAA00000028 /* nortvars.c in Sources */,
+				C0000029AAAAAAAA00000029 /* opentyr.c in Sources */,
+				C0000030AAAAAAAA00000030 /* opl.c in Sources */,
+				C0000031AAAAAAAA00000031 /* palette.c in Sources */,
+				C0000032AAAAAAAA00000032 /* params.c in Sources */,
+				C0000033AAAAAAAA00000033 /* pcxload.c in Sources */,
+				C0000034AAAAAAAA00000034 /* pcxmast.c in Sources */,
+				C0000035AAAAAAAA00000035 /* picload.c in Sources */,
+				C0000036AAAAAAAA00000036 /* player.c in Sources */,
+				C0000037AAAAAAAA00000037 /* shots.c in Sources */,
+				C0000038AAAAAAAA00000038 /* sizebuf.c in Sources */,
+				C0000039AAAAAAAA00000039 /* sndmast.c in Sources */,
+				C0000040AAAAAAAA00000040 /* sprite.c in Sources */,
+				C0000041AAAAAAAA00000041 /* starlib.c in Sources */,
+				C0000042AAAAAAAA00000042 /* tyrian2.c in Sources */,
+				C0000043AAAAAAAA00000043 /* varz.c in Sources */,
+				C0000044AAAAAAAA00000044 /* vga256d.c in Sources */,
+				C0000045AAAAAAAA00000045 /* vga_palette.c in Sources */,
+				C0000046AAAAAAAA00000046 /* video.c in Sources */,
+				C0000047AAAAAAAA00000047 /* video_scale.c in Sources */,
+				C0000048AAAAAAAA00000048 /* video_scale_hqNx.c in Sources */,
+				C0000049AAAAAAAA00000049 /* xmas.c in Sources */,
+				C0000050AAAAAAAA00000050 /* ios_main.m in Sources */,
+				C0000051AAAAAAAA00000051 /* ios_controls.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		CONF0001MMMMMMMM00000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"TARGET_IOS=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		CONF0002MMMMMMMM00000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"TARGET_IOS=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CONF0003MMMMMMMM00000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6QN9Y69X88;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Frameworks",
+				);
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/../src",
+					"$(PROJECT_DIR)/OpenTyrian2000",
+					"$(PROJECT_DIR)/Frameworks/SDL2.xcframework/ios-arm64/SDL2.framework/Headers",
+					"$(PROJECT_DIR)/Frameworks/SDL2.xcframework/ios-arm64_x86_64-simulator/SDL2.framework/Headers",
+				);
+				INFOPLIST_FILE = OpenTyrian2000/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Tyrian;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.games";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 26.2.1;
+				OTHER_CFLAGS = (
+					"-Wno-format-truncation",
+					"-Wno-missing-field-initializers",
+					"-Wno-shorten-64-to-32",
+					"-Wno-documentation",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.opentyrian.tyrian2000;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CONF0004MMMMMMMM00000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6QN9Y69X88;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Frameworks",
+				);
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/../src",
+					"$(PROJECT_DIR)/OpenTyrian2000",
+					"$(PROJECT_DIR)/Frameworks/SDL2.xcframework/ios-arm64/SDL2.framework/Headers",
+					"$(PROJECT_DIR)/Frameworks/SDL2.xcframework/ios-arm64_x86_64-simulator/SDL2.framework/Headers",
+				);
+				INFOPLIST_FILE = OpenTyrian2000/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Tyrian;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.games";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 26.2.1;
+				OTHER_CFLAGS = (
+					"-Wno-format-truncation",
+					"-Wno-missing-field-initializers",
+					"-Wno-shorten-64-to-32",
+					"-Wno-documentation",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.opentyrian.tyrian2000;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CFGL0001IIIIIIII00000001 /* Build configuration list for PBXProject "OpenTyrian2000" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CONF0001MMMMMMMM00000001 /* Debug */,
+				CONF0002MMMMMMMM00000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CFGL0002IIIIIIII00000002 /* Build configuration list for PBXNativeTarget "OpenTyrian2000" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CONF0003MMMMMMMM00000003 /* Debug */,
+				CONF0004MMMMMMMM00000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = PROJ0001LLLLLLLL00000001 /* Project object */;
+}
