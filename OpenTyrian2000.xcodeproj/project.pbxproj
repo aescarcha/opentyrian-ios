@@ -58,6 +58,7 @@
 		C0000049AAAAAAAA00000049 /* xmas.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000049AAAAAAAA00000049 /* xmas.c */; };
 		C0000050AAAAAAAA00000050 /* ios_main.m in Sources */ = {isa = PBXBuildFile; fileRef = S0000050AAAAAAAA00000050 /* ios_main.m */; };
 		C0000051AAAAAAAA00000051 /* ios_controls.m in Sources */ = {isa = PBXBuildFile; fileRef = S0000051AAAAAAAA00000051 /* ios_controls.m */; };
+		C0000052AAAAAAAA00000052 /* i18n.c in Sources */ = {isa = PBXBuildFile; fileRef = S0000052AAAAAAAA00000052 /* i18n.c */; };
 		F0000001BBBBBBBB00000001 /* SDL2.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = FR000001BBBBBBBB00000001 /* SDL2.xcframework */; };
 		F0000002BBBBBBBB00000002 /* SDL2.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = FR000001BBBBBBBB00000001 /* SDL2.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		F0000003BBBBBBBB00000003 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FR000002BBBBBBBB00000002 /* AVFoundation.framework */; };
@@ -157,6 +158,7 @@
 		H0000048AAAAAAAA00000048 /* video_scale.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = video_scale.h; sourceTree = "<group>"; };
 		H0000049AAAAAAAA00000049 /* xmas.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = xmas.h; sourceTree = "<group>"; };
 		H0000050AAAAAAAA00000050 /* ios_controls.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ios_controls.h; sourceTree = "<group>"; };
+		H0000052AAAAAAAA00000052 /* i18n.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = i18n.h; sourceTree = "<group>"; };
 		PROD0001EEEEEEEE00000001 /* OpenTyrian2000.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OpenTyrian2000.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		S0000001AAAAAAAA00000001 /* animlib.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = animlib.c; sourceTree = "<group>"; };
 		S0000002AAAAAAAA00000002 /* arg_parse.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = arg_parse.c; sourceTree = "<group>"; };
@@ -209,6 +211,7 @@
 		S0000049AAAAAAAA00000049 /* xmas.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = xmas.c; sourceTree = "<group>"; };
 		S0000050AAAAAAAA00000050 /* ios_main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ios_main.m; sourceTree = "<group>"; };
 		S0000051AAAAAAAA00000051 /* ios_controls.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ios_controls.m; sourceTree = "<group>"; };
+		S0000052AAAAAAAA00000052 /* i18n.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = i18n.c; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -276,6 +279,8 @@
 				H0000012AAAAAAAA00000012 /* game_menu.h */,
 				S0000013AAAAAAAA00000013 /* helptext.c */,
 				H0000013AAAAAAAA00000013 /* helptext.h */,
+				S0000052AAAAAAAA00000052 /* i18n.c */,
+				H0000052AAAAAAAA00000052 /* i18n.h */,
 				S0000014AAAAAAAA00000014 /* joystick.c */,
 				H0000014AAAAAAAA00000014 /* joystick.h */,
 				S0000015AAAAAAAA00000015 /* jukebox.c */,
@@ -475,6 +480,7 @@
 				C0000011AAAAAAAA00000011 /* fonthand.c in Sources */,
 				C0000012AAAAAAAA00000012 /* game_menu.c in Sources */,
 				C0000013AAAAAAAA00000013 /* helptext.c in Sources */,
+				C0000052AAAAAAAA00000052 /* i18n.c in Sources */,
 				C0000014AAAAAAAA00000014 /* joystick.c in Sources */,
 				C0000015AAAAAAAA00000015 /* jukebox.c in Sources */,
 				C0000016AAAAAAAA00000016 /* keyboard.c in Sources */,
@@ -618,6 +624,7 @@
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_PREPROCESSOR_DEFINITIONS = (
 					"TARGET_IOS=1",
+					"NDEBUG=1",
 					"$(inherited)",
 				);
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -641,8 +648,8 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 6QN9Y69X88;
+				CURRENT_PROJECT_VERSION = 4;
+				DEVELOPMENT_TEAM = "";
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(PROJECT_DIR)/Frameworks",
@@ -686,8 +693,8 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 6QN9Y69X88;
+				CURRENT_PROJECT_VERSION = 4;
+				DEVELOPMENT_TEAM = "";
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(PROJECT_DIR)/Frameworks",

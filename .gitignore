@@ -1,0 +1,22 @@
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+*.xcbkptlist
+*.pbxuser
+*.perspectivev3
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Build artifacts
+DerivedData/
+Build/
+build/
+*.o
+*.d
+
+# Code signing (don't commit personal profiles/certs)
+*.mobileprovision
+*.p12
+*.cer

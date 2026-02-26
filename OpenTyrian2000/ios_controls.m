@@ -360,7 +360,7 @@ static NSString *timestamp(void) {
     [_loadingOverlay addSubview:spinner];
 
     UILabel *label = [[UILabel alloc] init];
-    label.text = @"Loading keyboard...";
+    label.text = NSLocalizedString(@"Loading keyboard...", nil);
     label.textColor = [UIColor whiteColor];
     label.font = [UIFont systemFontOfSize:16 weight:UIFontWeightMedium];
     label.textAlignment = NSTextAlignmentCenter;
